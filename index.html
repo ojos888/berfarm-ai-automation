@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10243a">
+<meta name="description" content="Berfarm AI Automation mengembangkan AI Agent dan sistem otomatisasi workflow untuk bisnis.">
+<title>Berfarm AI Automation | Otomatisasi Cerdas</title>
+
+<style>
+:root {
+  --navy: #10243a;
+  --blue: #2476c7;
+  --light: #f4f7fb;
+  --text: #263648;
+  --muted: #718096;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: white;
+}
+
+.container {
+  width: min(1100px, 90%);
+  margin: auto;
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav {
+  min-height: 72px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo span { color: #70b7ff; }
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover { color: #70b7ff; }
+
+.hero {
+  background: linear-gradient(135deg, #10243a, #19466d);
+  color: white;
+  padding: 110px 0;
+}
+
+.hero-content { max-width: 760px; }
+
+.tag {
+  display: inline-block;
+  color: #a8d5ff;
+  border: 1px solid #49769d;
+  padding: 5px 13px;
+  border-radius: 30px;
+  font-size: 12px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 60px);
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.hero h1 span { color: #70b7ff; }
+
+.hero p {
+  color: #d0deec;
+  max-width: 650px;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover { background: #165fa6; }
+
+section { padding: 85px 0; }
+
+.section-title {
+  font-size: 32px;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.section-desc {
+  color: var(--muted);
+  max-width: 680px;
+  margin-bottom: 38px;
+}
+
+.about { background: var(--light); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 26px;
+  border-radius: 12px;
+  border: 1px solid #e4eaf1;
+}
+
+.card h3 {
+  color: var(--navy);
+  margin-bottom: 12px;
+  font-size: 19px;
+}
+
+.card p { color: var(--muted); font-size: 14px; }
+
+.project {
+  background: var(--navy);
+  color: white;
+  border-radius: 15px;
+  padding: 38px;
+}
+
+.project h3 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.project p { color: #d0deec; }
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  margin-top: 28px;
+}
+
+.project ul {
+  padding-left: 20px;
+  color: #d0deec;
+}
+
+.project li { margin-bottom: 8px; }
+
+.status {
+  display: inline-block;
+  background: #234c70;
+  color: #b8dcff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tool {
+  background: #eaf2fa;
+  color: #244b70;
+  padding: 9px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.services { background: var(--light); }
+
+.contact {
+  background: #10243a;
+  color: white;
+  text-align: center;
+}
+
+.contact h2 { color: white; }
+
+.contact p {
+  color: #d0deec;
+  max-width: 600px;
+  margin: 15px auto 25px;
+}
+
+footer {
+  background: #0b1a2a;
+  color: #a9b8c8;
+  padding: 24px 0;
+  text-align: center;
+  font-size: 13px;
+}
+
+@media (max-width: 750px) {
+  nav { flex-direction: column; padding: 16px 0; }
+  nav ul { gap: 14px; flex-wrap: wrap; justify-content: center; }
+  nav a { font-size: 12px; }
+  .hero { padding: 75px 0; }
+  section { padding: 60px 0; }
+  .grid, .project-grid { grid-template-columns: 1fr; }
+  .project { padding: 25px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">BERFARM <span>AI AUTOMATION</span></div>
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="beranda">
+  <div class="container">
+    <div class="hero-content">
+      <span class="tag">AI AGENT & WORKFLOW AUTOMATION</span>
+      <h1>Otomatisasi Cerdas untuk <span>Bisnis Modern</span></h1>
+      <p>
+        Kami mengembangkan AI Agent dan sistem otomatisasi
+        untuk membantu bisnis mengurangi pekerjaan berulang,
+        meningkatkan efisiensi, dan mengoptimalkan proses kerja.
+      </p>
+      <a href="#proyek" class="btn">Lihat Proyek Kami</a>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="tentang">
+  <div class="container">
+    <h2 class="section-title">Tentang Berfarm</h2>
+    <p class="section-desc">
+      Berfarm AI Automation berfokus pada pengembangan
+      sistem otomatisasi berbasis kecerdasan buatan.
+      Kami mengintegrasikan berbagai teknologi untuk
+      membangun alur kerja yang lebih efisien.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>AI Agent</h3>
+        <p>
+          Mengembangkan sistem AI yang dapat menjalankan
+          tugas berdasarkan instruksi dan alur kerja.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Otomatisasi Workflow</h3>
+        <p>
+          Menghubungkan aplikasi dan layanan agar
+          pekerjaan berulang dapat dijalankan otomatis.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Integrasi AI</h3>
+        <p>
+          Mengintegrasikan model AI, API, database,
+          dan berbagai aplikasi pendukung.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="layanan">
+  <div class="container">
+    <h2 class="section-title">Layanan</h2>
+    <p class="section-desc">
+      Solusi otomatisasi yang menjadi fokus pengembangan Berfarm.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>AI Agent Development</h3>
+        <p>
+          Pengembangan agen AI untuk membantu menjalankan
+          tugas dan proses kerja tertentu.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Business Automation</h3>
+        <p>
+          Otomatisasi proses bisnis, pengolahan data,
+          dan integrasi antar aplikasi.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>AI Content Automation</h3>
+        <p>
+          Sistem otomatisasi pembuatan naskah,
+          narasi, visual, dan video berbasis AI.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proyek" class="about">
+  <div class="container">
+    <h2 class="section-title">Proyek Unggulan</h2>
+    <p class="section-desc">
+      Contoh penerapan teknologi otomatisasi yang telah dikembangkan.
+    </p>
+
+    <div class="project">
+      <span class="status">Proyek aktif dalam pengembangan</span>
+      <h3>Santri Matuh</h3>
+      <p>AI Content Automation</p>
+
+      <p style="margin-top:18px">
+        Sistem otomatisasi produksi video edukasi Islami
+        menggunakan AI dan workflow n8n. Sistem ini dirancang
+        untuk mengintegrasikan proses pembuatan konten,
+        pemeriksaan materi, produksi media, hingga publikasi.
+      </p>
+
+      <div class="project-grid">
+        <div>
+          <h3 style="font-size:19px">Fitur yang telah diuji</h3>
+          <ul>
+            <li>Pembuatan naskah menggunakan AI.</li>
+            <li>Pemeriksaan akurasi materi.</li>
+            <li>Pembuatan narasi dengan Edge TTS.</li>
+            <li>Pembuatan lima gambar adegan.</li>
+            <li>Pembuatan subtitle.</li>
+            <li>Rendering video vertikal dengan FFmpeg.</li>
+            <li>Pengujian upload YouTube privat.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 style="font-size:19px">Teknologi</h3>
+          <div class="tools">
+            <span class="tool">n8n</span>
+            <span class="tool">Groq</span>
+            <span class="tool">Gemini</span>
+            <span class="tool">Python</span>
+            <span class="tool">FFmpeg</span>
+            <span class="tool">Edge TTS</span>
+            <span class="tool">Google Sheets</span>
+            <span class="tool">Docker</span>
+            <span class="tool">Ubuntu VPS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services">
+  <div class="container">
+    <h2 class="section-title">Pendekatan Kami</h2>
+    <p class="section-desc">
+      Setiap sistem dikembangkan berdasarkan kebutuhan
+      dan proses kerja yang ingin diotomatisasi.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Analisis Proses</h3>
+        <p>Mengidentifikasi pekerjaan berulang dan kebutuhan otomatisasi.</p>
+      </div>
+
+      <div class="card">
+        <h3>Pengembangan Sistem</h3>
+        <p>Membangun dan mengintegrasikan workflow sesuai kebutuhan.</p>
+      </div>
+
+      <div class="card">
+        <h3>Pengujian</h3>
+        <p>Menguji fungsi sistem sebelum digunakan dalam operasional.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="kontak">
+  <div class="container">
+    <h2>Ingin Mengotomatisasi Bisnis Anda?</h2>
+    <p>
+      Berfarm AI Automation berfokus pada pengembangan
+      solusi AI dan workflow automation.
+      Hubungi kami untuk membahas kebutuhan otomatisasi Anda.
+    </p>
+    <p>Informasi kontak bisnis akan segera ditambahkan.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    © 2026 Berfarm AI Automation. Seluruh hak cipta dilindungi.
+  </div>
+</footer>
+
+</body>
+</html>
